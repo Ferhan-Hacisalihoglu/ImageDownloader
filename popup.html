@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <title>Google Görsel İndirici</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      background: #ffffff;
+      color: #202124;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: 16px;
+      color: #1a73e8;
+    }
+    .hint {
+      margin: 0 0 14px;
+      color: #5f6368;
+      line-height: 1.4;
+    }
+    fieldset {
+      margin: 0 0 12px;
+      padding: 8px 10px 10px;
+      border: 1px solid #dadce0;
+      border-radius: 8px;
+    }
+    legend {
+      padding: 0 4px;
+      color: #5f6368;
+      font-size: 12px;
+    }
+    fieldset label {
+      display: block;
+      padding: 3px 0;
+      cursor: pointer;
+    }
+    input[type="radio"],
+    input[type="checkbox"] {
+      accent-color: #1a73e8;
+      margin: 0 6px 0 0;
+      vertical-align: -2px;
+    }
+    .check {
+      display: block;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+    button {
+      width: 100%;
+      padding: 10px 12px;
+      border: 0;
+      border-radius: 8px;
+      background: #1a73e8;
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #1765cc;
+    }
+    button:disabled {
+      background: #a8c7fa;
+      cursor: default;
+    }
+    #status {
+      margin: 12px 0 0;
+      min-height: 18px;
+      line-height: 1.45;
+      color: #5f6368;
+      word-break: break-word;
+    }
+    #status.work {
+      color: #1a73e8;
+    }
+    #status.error {
+      color: #c5221f;
+    }
+  </style>
+</head>
+<body>
+  <h1>Google Görsel İndirici</h1>
+  <p class="hint">Google Görseller sekmesinde bir arama açın, sonra resimleri indirin.</p>
+
+  <fieldset>
+    <legend>Ne indirilsin?</legend>
+    <label><input type="radio" name="mode" value="original" checked> Orijinal boyut (önerilen)</label>
+    <label><input type="radio" name="mode" value="thumb"> Görünen küçük resimler</label>
+    <label><input type="radio" name="mode" value="both"> Her ikisi</label>
+  </fieldset>
+
+  <label class="check"><input type="checkbox" id="scroll" checked> Önce sayfayı kaydır (daha çok resim)</label>
+
+  <button id="start" type="button">Resimleri indir</button>
+
+  <p id="status" role="status"></p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

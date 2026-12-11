@@ -1,0 +1,59 @@
+{
+  "manifest_version": 2,
+  "name": "Google Görsel İndirici",
+  "version": "1.0",
+  "description": "Google Görseller arama sayfasındaki resimleri tek tıkla indirir.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "google-gorsel-indirici@freebuff.local",
+      "strict_min_version": "91.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["downloads", "activeTab"],
+  "browser_action": {
+    "default_title": "Google Görsel İndirici",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon.svg",
+      "32": "icons/icon.svg",
+      "48": "icons/icon.svg",
+      "96": "icons/icon.svg"
+    }
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.google.com/*",
+        "*://*.google.com.tr/*",
+        "*://*.google.co.uk/*",
+        "*://*.google.de/*",
+        "*://*.google.fr/*",
+        "*://*.google.es/*",
+        "*://*.google.it/*",
+        "*://*.google.nl/*",
+        "*://*.google.pl/*",
+        "*://*.google.ru/*",
+        "*://*.google.co.jp/*",
+        "*://*.google.com.br/*",
+        "*://*.google.com.au/*",
+        "*://*.google.ca/*",
+        "*://*.google.in/*",
+        "*://*.google.az/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
