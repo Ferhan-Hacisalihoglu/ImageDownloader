@@ -1,6 +1,6 @@
 "use strict";
 
-// Resimleri sırayla indirilenler klasörüne kaydeder.
+// Saves images sequentially in the Downloads folder.
 
 const DOWNLOAD_DELAY_MS = 150;
 
@@ -30,8 +30,8 @@ function buildFolder(query) {
     "-" +
     pad(date.getMinutes());
 
-  const name = sanitize(query || "gorseller").slice(0, 40) || "gorseller";
-  return "GoogleGorseller/" + name + "_" + stamp;
+  const name = sanitize(query || "images").slice(0, 40) || "images";
+  return "Images/" + name + "_" + stamp;
 }
 
 function buildFilename(url, index) {
@@ -51,7 +51,7 @@ function buildFilename(url, index) {
     base = base.slice(0, -extMatch[0].length);
   }
 
-  base = sanitize(base).replace(/\.+$/, "").slice(0, 60) || "resim";
+  base = sanitize(base).replace(/\.+$/, "").slice(0, 60) || "image";
   return String(index + 1).padStart(4, "0") + "-" + base + ext;
 }
 

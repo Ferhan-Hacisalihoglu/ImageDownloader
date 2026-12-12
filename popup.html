@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Google Görsel İndirici</title>
+  <title>Image Downloader</title>
   <style>
     :root {
       color-scheme: light;
@@ -87,19 +87,19 @@
   </style>
 </head>
 <body>
-  <h1>Google Görsel İndirici</h1>
-  <p class="hint">Google Görseller sekmesinde bir arama açın, sonra resimleri indirin.</p>
+  <h1>Image Downloader</h1>
+  <p class="hint">Open an image search on Google, Bing, Yandex, or DuckDuckGo, then download the images.</p>
 
   <fieldset>
-    <legend>Ne indirilsin?</legend>
-    <label><input type="radio" name="mode" value="original" checked> Orijinal boyut (önerilen)</label>
-    <label><input type="radio" name="mode" value="thumb"> Görünen küçük resimler</label>
-    <label><input type="radio" name="mode" value="both"> Her ikisi</label>
+    <legend>What to download</legend>
+    <label><input type="radio" name="mode" value="original" checked> Original size (recommended)</label>
+    <label><input type="radio" name="mode" value="thumb"> Visible thumbnails</label>
+    <label><input type="radio" name="mode" value="both"> Both</label>
   </fieldset>
 
-  <label class="check"><input type="checkbox" id="scroll" checked> Önce sayfayı kaydır (daha çok resim)</label>
+  <label class="check"><input type="checkbox" id="scroll" checked> Scroll the page first (find more images)</label>
 
-  <button id="start" type="button">Resimleri indir</button>
+  <button id="start" type="button">Download images</button>
 
   <p id="status" role="status"></p>
 
