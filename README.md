@@ -2,6 +2,8 @@
 
 A Firefox browser extension that collects images from image search results and downloads them in batches.
 
+**Install from AMO:** https://addons.mozilla.org/en-US/firefox/addon/image-downloader-ferhan/
+
 ## Features
 
 - Supports image search results on Google, Bing, Yandex, and DuckDuckGo.
@@ -13,14 +15,20 @@ A Firefox browser extension that collects images from image search results and d
 
 ## Installation
 
-This repository does not include a packaged release. To load the extension in Firefox for testing:
+### From Mozilla Add-ons (recommended)
+
+Install the signed release directly from AMO:
+
+https://addons.mozilla.org/en-US/firefox/addon/image-downloader-ferhan/
+
+### Temporary installation (for testing)
 
 1. Open `about:debugging` in Firefox.
 2. Select **This Firefox**.
 3. Select **Load Temporary Add-on...**.
 4. Choose the `manifest.json` file from this repository.
 
-Temporary add-ons are removed when Firefox closes. For regular use, install a signed release if one is published for this project.
+Temporary add-ons are removed when Firefox closes. For regular use, install the signed release from AMO.
 
 ## Usage
 
